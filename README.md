@@ -1,5 +1,4 @@
    # Expense Tracker CLI
-     ![Test Suite](https://github.com/Adaora101/expense-tracker-cli/actions/workflows/test_suite.yml/badge.svg)
    A command-line app to add, edit, delete, and summarize personal expenses.
 
    ## Team Members
@@ -38,4 +37,10 @@
    Security decisions for this repository:
    - SECURITY.md explains supported versions and how to report a vulnerability privately.
    - Dependabot alerts, security updates and version updates are on, so known-vulnerable dependencies are flagged and patched through pull requests. Grouped updates reduce alert fatigue.
+
+   ## Previous Repositories
+   https://github.com/Adaora101/tdee-calculator-DevOps
+   https://github.com/Adaora101/tdee-calculator
+   I Started the Project over again multiple times, as I believed my repo had to be perfect however the point of this project however was to learn 
+   DevOps practices not to be perfect.
  
