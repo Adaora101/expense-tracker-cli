@@ -230,3 +230,4 @@ config/secrets.json
 *.key
 expenses.json
 docs/
+*.log
