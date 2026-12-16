@@ -5,6 +5,7 @@ Author: Adaora Obialo
 Version: 1.0
 """
 import argparse
+import logging
 from expense_tracker.expenses import (
     add_expense,
     list_expenses,
@@ -15,7 +16,13 @@ from expense_tracker.expenses import (
 
 
 def main():
+    
     """Parse command-line arguments and run the chosen command."""
+    logging.basicConfig(
+        filename="expense_tracker.log",
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(name)s: %(message)s",
+    )
     parser = argparse.ArgumentParser(prog="expense-tracker")
     sub = parser.add_subparsers(dest="command")
 
